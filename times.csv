@@ -1,0 +1,180 @@
+id;nome;orc;sig;cor1;cor2;pat;pais;f
+fla;Flamengo;150;FLA;#c8102e;#111;h;BRA;115
+pal;Palmeiras;140;PAL;#006437;#fff;p;BRA;110
+cru;Cruzeiro;90;CRU;#0a3d91;#fff;p;BRA;85
+flu;Fluminense;70;FLU;#7a0026;#00613c;v;BRA;75
+bah;Bahia;80;BAH;#0057b8;#e4002b;v;BRA;80
+cap;Athletico-PR;60;CAP;#c8102e;#111;v;BRA;70
+gre;Grêmio;75;GRE;#0d80bf;#111;v;BRA;77
+spa;São Paulo;90;SAO;#e30613;#111;h;BRA;85
+cor;Corinthians;110;COR;#111;#fff;p;BRA;95
+vas;Vasco;80;VAS;#111;#fff;d;BRA;80
+san;Santos;70;SAN;#f4f4f4;#111;p;BRA;75
+atm;Atlético-MG;85;CAM;#111;#fff;v;BRA;82
+cur;Coritiba;40;CFC;#00553a;#fff;p;BRA;60
+vit;Vitória;40;VIT;#e30613;#111;h;BRA;60
+mir;Mirassol;40;MIR;#f6c800;#00a859;h;BRA;60
+bra;Bragantino;65;RBB;#f4f4f4;#e30613;p;BRA;72
+bot;Botafogo;110;BOT;#111;#fff;v;BRA;95
+int;Internacional;95;INT;#e5050f;#fff;p;BRA;87
+rem;Remo;20;REM;#0b2a6b;#fff;h;BRA;50
+chp;Chapecoense;22;CHA;#00a859;#fff;v;BRA;51
+boc;Boca Juniors;126;BOC;#0a3a8f;#f5c400;h;ARG;76
+riv;River Plate;126;RIV;#f4f4f4;#d6001c;d;ARG;76
+rac;Racing;102;RAC;#7fc4ec;#f4f4f4;v;ARG;72
+est;Estudiantes;102;EST;#d6001c;#f4f4f4;v;ARG;72
+lan;Lanús;102;LAN;#8a0f2c;#f4f4f4;p;ARG;72
+rcn;Rosario Central;90;ROS;#0a3a8f;#f5c400;v;ARG;70
+ria;Independiente Rivadavia;84;IRI;#0a3a8f;#f4f4f4;v;ARG;69
+tig;Tigre;66;TIG;#0a3a8f;#d6001c;v;ARG;66
+slo;San Lorenzo;72;SLO;#0a2a6b;#d6001c;v;ARG;67
+pla;Platense;60;PLA;#6b3a1e;#f4f4f4;h;ARG;65
+bar;Barracas Central;48;BAR;#d6001c;#f4f4f4;v;ARG;63
+rie;Deportivo Riestra;42;RIE;#111111;#f4f4f4;v;ARG;62
+pen;Peñarol;102;PEN;#f5c400;#111111;v;URU;72
+nac;Nacional;96;NAC;#f4f4f4;#0a3a8f;h;URU;71
+mct;Montevideo City Torque;60;MCT;#7fc4ec;#f4f4f4;p;URU;65
+bos;Boston River;36;BOS;#0a6b2a;#f4f4f4;v;URU;61
+juv;Juventud;36;JUV;#0a3a8f;#f4f4f4;p;URU;61
+ldu;LDU Quito;108;LDU;#f4f4f4;#0a2a6b;p;EQU;73
+idv;Independiente del Valle;114;IDV;#111111;#0a3a8f;h;EQU;74
+bsc;Barcelona SC;102;BSC;#f5c400;#111111;p;EQU;72
+cue;Deportivo Cuenca;36;CUE;#d6001c;#f4f4f4;p;EQU;61
+mac;Macará;36;MAC;#0a3a8f;#f5c400;p;EQU;61
+lbd;Libertad;84;LBD;#111111;#f4f4f4;v;PAR;69
+cer;Cerro Porteño;78;CER;#0a3a8f;#d6001c;v;PAR;68
+oli;Olimpia;96;OLI;#f4f4f4;#111111;h;PAR;71
+rcl;Recoleta;24;RCL;#0a6b2a;#f4f4f4;p;PAR;59
+jun;Junior;84;JUN;#d6001c;#f4f4f4;v;COL;69
+sfe;Independiente Santa Fe;72;ISF;#d6001c;#f4f4f4;p;COL;67
+med;Independiente Medellín;72;DIM;#d6001c;#0a3a8f;p;COL;67
+tol;Deportes Tolima;66;TOL;#7a0026;#f5c400;p;COL;66
+mil;Millonarios;78;MIL;#0a3a8f;#f4f4f4;p;COL;68
+amc;América de Cali;66;AME;#d6001c;#f4f4f4;p;COL;66
+ucc;Universidad Católica;72;UCA;#f4f4f4;#0a3a8f;p;CHI;67
+coq;Coquimbo Unido;66;COQ;#f5c400;#111111;p;CHI;66
+ohi;O'Higgins;54;OHI;#7fc4ec;#f4f4f4;p;CHI;64
+pls;Palestino;48;PLE;#0a6b2a;#d6001c;p;CHI;63
+aud;Audax Italiano;42;AUD;#0a6b2a;#f4f4f4;p;CHI;62
+bol;Bolívar;66;BOL;#7fc4ec;#f4f4f4;p;BOL;66
+alr;Always Ready;42;ALR;#d6001c;#f4f4f4;v;BOL;62
+blo;Blooming;30;BLO;#0a6b2a;#f4f4f4;p;BOL;60
+ipe;Independiente Petrolero;20;IPE;#d6001c;#f4f4f4;p;BOL;58
+uni;Universitario;114;UNI;#f6e7c1;#7a0026;p;PER;74
+scr;Sporting Cristal;102;SCR;#7fc4ec;#f4f4f4;p;PER;72
+cus;Cusco;36;CUS;#d6001c;#111111;v;PER;61
+cie;Cienciano;30;CIE;#d6001c;#f4f4f4;p;PER;60
+ala;Alianza Atlético;20;AAT;#0a3a8f;#f4f4f4;p;PER;58
+lgu;Deportivo La Guaira;60;DLG;#0a3a8f;#d6001c;p;VEN;65
+ucv;Universidad Central;20;UCV;#d6001c;#f4f4f4;p;VEN;57
+car;Caracas;78;CAR;#7a0026;#f4f4f4;p;VEN;68
+pcb;Puerto Cabello;66;PCB;#f5c400;#0a2a6b;p;VEN;66
+cbo;Carabobo;72;CBO;#d6001c;#f4f4f4;p;VEN;67
+ald;Aldosivi;66;ALD;#f5c400;#0a6b2a;v;ARG;66
+arg;Argentinos Juniors;90;ARJ;#d6001c;#f4f4f4;p;ARG;70
+att;Atlético Tucumán;54;ATU;#7fc4ec;#f4f4f4;v;ARG;64
+ban;Banfield;66;BAN;#0a6b2a;#f4f4f4;v;ARG;66
+bel;Belgrano;78;BEL;#7fc4ec;#f4f4f4;p;ARG;68
+ccs;Central Córdoba (SdE);42;CCO;#111111;#f4f4f4;v;ARG;62
+dyj;Defensa y Justicia;54;DYJ;#0a6b2a;#f5c400;p;ARG;64
+erc;Estudiantes de Río Cuarto;20;ERC;#d6001c;#f4f4f4;v;ARG;57
+glp;Gimnasia La Plata;48;GLP;#0a2a6b;#f4f4f4;v;ARG;63
+gme;Gimnasia de Mendoza;20;GME;#0a2a6b;#f4f4f4;v;ARG;58
+hur;Huracán;66;HUR;#f4f4f4;#d6001c;p;ARG;66
+ind;Independiente;90;IND;#d6001c;#f4f4f4;p;ARG;70
+ist;Instituto;42;INS;#d6001c;#f4f4f4;v;ARG;62
+new;Newell's Old Boys;66;NOB;#d6001c;#111111;v;ARG;66
+sar;Sarmiento;30;SAR;#0a6b2a;#f4f4f4;v;ARG;60
+tal;Talleres;78;TAL;#0a2a6b;#f4f4f4;v;ARG;68
+usf;Unión (Santa Fe);54;UNS;#d6001c;#f4f4f4;v;ARG;64
+vel;Vélez Sarsfield;90;VEL;#f4f4f4;#0a2a6b;p;ARG;70
+abb;ABB;20;ABB;#111111;#f4f4f4;v;BOL;55
+aur;Aurora;30;AUR;#7fc4ec;#f4f4f4;v;BOL;60
+gua;Guabirá;20;GUA;#0a6b2a;#f4f4f4;v;BOL;55
+gvs;GV San José;20;GVS;#0a3a8f;#f4f4f4;v;BOL;56
+npo;Nacional Potosí;20;NPO;#d6001c;#f4f4f4;v;BOL;58
+ori;Oriente Petrolero;30;ORI;#0a6b2a;#f4f4f4;v;BOL;60
+rou;Real Oruro;20;ROR;#d6001c;#111111;p;BOL;54
+rpo;Real Potosí;20;RPO;#0a3a8f;#f4f4f4;v;BOL;56
+rto;Real Tomayapo;20;RTO;#f5c400;#0a3a8f;p;BOL;53
+sab;San Antonio Bulo Bulo;20;SAB;#0a3a8f;#f4f4f4;p;BOL;55
+tsg;The Strongest;54;STR;#f5c400;#111111;v;BOL;64
+vin;Universitario de Vinto;20;UVI;#0a3a8f;#f4f4f4;p;BOL;55
+coc;Colo-Colo;102;CCL;#f4f4f4;#111111;p;CHI;72
+uch;Universidad de Chile;72;UCH;#0a2a6b;#d6001c;p;CHI;67
+cob;Cobresal;42;COB;#f08a00;#f4f4f4;p;CHI;62
+hua;Huachipato;42;HUA;#0a2a6b;#111111;v;CHI;62
+nub;Ñublense;42;ÑUB;#d6001c;#f4f4f4;p;CHI;62
+lim;Deportes Limache;36;LIM;#f5c400;#111111;p;CHI;61
+ula;Unión La Calera;30;ULC;#d6001c;#f4f4f4;p;CHI;60
+lse;Deportes La Serena;36;DLS;#d6001c;#111111;p;CHI;61
+eve;Everton;42;EVE;#f5c400;#0a3a8f;p;CHI;62
+ude;Universidad de Concepción;30;UDC;#f5c400;#5a2a82;p;CHI;60
+dco;Deportes Concepción;24;DCO;#5a2a82;#f4f4f4;p;CHI;59
+agu;Águilas Doradas;42;AGU;#f5c400;#111111;p;COL;62
+alv;Alianza Valledupar;20;ALV;#f5c400;#0a6b2a;p;COL;58
+buc;Atlético Bucaramanga;60;BUC;#f5c400;#0a6b2a;p;COL;65
+anc;Atlético Nacional;84;ANA;#0a6b2a;#f4f4f4;h;COL;69
+bch;Boyacá Chicó;20;BCH;#f4f4f4;#111111;v;COL;56
+cuc;Cúcuta Deportivo;20;CUC;#d6001c;#111111;v;COL;58
+dca;Deportivo Cali;48;CAL;#0a6b2a;#f4f4f4;v;COL;63
+pas;Deportivo Pasto;54;PAS;#f5c400;#d6001c;p;COL;64
+per;Deportivo Pereira;30;PER;#f5c400;#d6001c;p;COL;60
+fcc;Fortaleza CEIF;30;FOR;#0a2a6b;#f4f4f4;p;COL;60
+ibo;Internacional de Bogotá;36;INB;#d6001c;#111111;p;COL;61
+jag;Jaguares de Córdoba;20;JAG;#f5c400;#0a3a8f;p;COL;56
+llm;Llaneros;24;LLA;#f5c400;#111111;p;COL;59
+onc;Once Caldas;54;ONC;#f4f4f4;#0a6b2a;v;COL;64
+auc;Aucas;78;AUC;#f5c400;#d6001c;p;EQU;68
+del;Delfín;20;DEL;#f5c400;#0a3a8f;p;EQU;58
+eme;Emelec;84;EME;#0a3a8f;#f4f4f4;p;EQU;69
+gcf;Guayaquil City;36;GCF;#d6001c;#f4f4f4;p;EQU;61
+leo;Leones FC;20;LEO;#f5c400;#111111;p;EQU;58
+lbe;Libertad (Loja);20;LIB;#d6001c;#f4f4f4;p;EQU;58
+man;Manta FC;20;MAN;#f5c400;#0a3a8f;p;EQU;56
+mus;Mushuc Runa;24;MUS;#f5c400;#d6001c;p;EQU;59
+ore;Orense;42;ORE;#f5c400;#0a6b2a;p;EQU;62
+tec;Técnico Universitario;42;TEC;#d6001c;#f4f4f4;p;EQU;62
+ucq;Universidad Católica (Quito);84;UCQ;#f4f4f4;#0a2a6b;p;EQU;69
+grn;Guaraní;54;GUA;#f5c400;#111111;v;PAR;64
+nap;Nacional (Paraguay);66;NAC;#0a2a6b;#d6001c;v;PAR;66
+rub;Rubio Ñu;20;RUB;#0a6b2a;#f4f4f4;v;PAR;58
+slp;San Lorenzo (Paraguay);20;SLC;#0a3a8f;#f4f4f4;p;PAR;56
+ame;Sportivo Ameliano;42;AME;#d6001c;#111111;p;PAR;62
+luq;Sportivo Luqueño;24;LUQ;#f5c400;#0a3a8f;p;PAR;59
+tri;Sportivo Trinidense;42;TRI;#f4f4f4;#111111;p;PAR;62
+dmy;Sportivo 2 de Mayo;20;DMY;#0a3a8f;#f4f4f4;p;PAR;57
+all;Alianza Lima;108;ALI;#0a2a6b;#f4f4f4;v;PER;73
+adt;ADT;20;ADT;#d6001c;#f4f4f4;p;PER;56
+gra;Atlético Grau;20;GRA;#f5c400;#111111;p;PER;58
+com;Comerciantes Unidos;20;COM;#f4f4f4;#d6001c;p;PER;55
+gar;Deportivo Garcilaso;30;GAR;#d6001c;#f4f4f4;p;PER;60
+moq;Deportivo Moquegua;20;MOQ;#f5c400;#0a6b2a;p;PER;53
+mel;FBC Melgar;90;MEL;#d6001c;#111111;v;PER;70
+caj;FC Cajamarca;20;CAJ;#d6001c;#f4f4f4;p;PER;54
+jp2;Juan Pablo II College;20;JP2;#0a3a8f;#f4f4f4;p;PER;58
+cha;Los Chankas;30;CHA;#d6001c;#111111;p;PER;60
+sbo;Sport Boys;42;SBO;#e88aa8;#111111;p;PER;62
+shu;Sport Huancayo;54;SHU;#d6001c;#0a2a6b;p;PER;64
+utc;UTC;20;UTC;#d6001c;#f4f4f4;p;PER;56
+alb;Albion;48;ALB;#0a2a6b;#f4f4f4;v;URU;63
+cen;Central Español;30;CEN;#0a2a6b;#d6001c;p;URU;60
+cro;Cerro;36;CRO;#7fc4ec;#f4f4f4;v;URU;61
+clg;Cerro Largo;48;CLA;#0a3a8f;#f4f4f4;p;URU;63
+dan;Danubio;54;DAN;#f4f4f4;#111111;v;URU;64
+def;Defensor Sporting;66;DEF;#5a2a82;#f4f4f4;p;URU;66
+dma;Deportivo Maldonado;54;DMA;#0a3a8f;#f4f4f4;p;URU;64
+liv;Liverpool (Uruguai);66;LIV;#0a2a6b;#111111;v;URU;66
+wan;Montevideo Wanderers;60;WAN;#f4f4f4;#111111;v;URU;65
+rcm;Racing (Montevidéu);60;RAM;#0a6b2a;#f4f4f4;p;URU;65
+pro;Progreso;48;PRO;#d6001c;#f5c400;v;URU;63
+anz;Anzoátegui;20;ANZ;#d6001c;#f4f4f4;p;VEN;55
+tch;Deportivo Táchira;90;TAC;#f5c400;#111111;v;VEN;70
+emd;Estudiantes de Mérida;20;EDM;#d6001c;#f4f4f4;v;VEN;58
+mtr;Metropolitanos;54;MTR;#0a2a6b;#d6001c;p;VEN;64
+mon;Monagas;24;MON;#f5c400;#111111;p;VEN;59
+por;Portuguesa;20;POR;#f4f4f4;#0a6b2a;p;VEN;58
+ray;Rayo Zuliano;20;RAY;#0a2a6b;#f4f4f4;p;VEN;56
+tru;Trujillanos;20;TRU;#d6001c;#111111;p;VEN;55
+zam;Zamora;20;ZAM;#f4f4f4;#111111;p;VEN;58
+rpu;River Plate (Uruguai);30;RPU;#f4f4f4;#0a3a8f;p;URU;60

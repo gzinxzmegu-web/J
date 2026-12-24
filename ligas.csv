@@ -1,0 +1,14 @@
+id;nome;pais;tipo
+BRA;Brasileirão Betano;BRA;nacional
+ARG;Liga Profesional;ARG;nacional
+BOL;Liga 1XBET.TV;BOL;nacional
+PAR;Copa de Primera;PAR;nacional
+CHI;Liga de Primera;CHI;nacional
+URU;Liga AUF Uruguaya;URU;nacional
+COL;Liga BetPlay;COL;nacional
+PER;Liga 1;PER;nacional
+EQU;LigaPro Serie A;EQU;nacional
+VEN;Liga FUTVE;VEN;nacional
+lib;CONMEBOL Libertadores;CON;continental
+sul;CONMEBOL Sul-Americana;CON;continental
+rec;CONMEBOL Recopa;CON;continental
